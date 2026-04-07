@@ -1,0 +1,16 @@
+[
+  {
+    "txid": "18f880e9-23be-444a-9416-e13b6d655af0",
+    "account": "agent_a",
+    "type": "DEBIT",
+    "amount": 200,
+    "time": "2026-04-05 20:04:17.768251"
+  },
+  {
+    "txid": "18f880e9-23be-444a-9416-e13b6d655af0",
+    "account": "agent_b",
+    "type": "CREDIT",
+    "amount": 200,
+    "time": "2026-04-05 20:04:17.768251"
+  }
+]
